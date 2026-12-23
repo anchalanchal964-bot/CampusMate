@@ -4,14 +4,6 @@
 
 # 🎓 CampusMate – AI-Powered Student Assistant Portal
 
-<div align="center">
-
-![CampusMate Portal](portal.png)
-
-**A Smart Academic Management Platform for Students and Faculty**
-
-</div>
-
 ## 📌 About the Project
 
 CampusMate is an AI-powered student assistant portal designed to simplify academic management and improve communication between students and faculty. It provides separate dashboards to manage academic activities in one place.
