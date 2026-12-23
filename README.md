@@ -68,6 +68,4 @@ The main objective of CampusMate is to create a centralized, user-friendly acade
 
 **Anchal**
 
-BCA – Artificial Intelligence and Machine Learning
 
-GitHub: [Your GitHub Profile Link]
