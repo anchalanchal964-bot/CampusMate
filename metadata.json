@@ -1,0 +1,7 @@
+{
+  "name": "CampusMate - AI Student Assistant Portal",
+  "description": "Attractive, modern, and intelligent campus portal featuring personalized Student and Faculty Dashboards, syllabus-aligned schedules, duties, coursework tracking, and university academic services.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
